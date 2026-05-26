@@ -1,0 +1,81 @@
+# --- OS ---
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*~
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.dmypy.json
+dmypy.json
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+build/
+dist/
+*.egg
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# --- Secrets and local config ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials.json
+.streamlit/secrets.toml
+
+# --- OpenClaw local runtime ---
+.openclaw-local/
+
+# --- Generated app outputs (intraday trader / analysts) ---
+web_runs/
+cache/
+output/
+local_ai_data_analyst/web_runs/
+local_data_analyst/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Editors and IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Cursor local session data (commit .cursor/rules/ explicitly if you add shared rules)
+.cursor/
+
+# --- Logs and local databases ---
+*.log
+logs/
+*.sqlite
+*.sqlite3
+*.db
